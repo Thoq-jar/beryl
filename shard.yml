@@ -1,0 +1,13 @@
+name: beryl
+version: 0.1.0
+
+authors:
+  - Thoq <tristanshaw000@gmail.com>
+
+targets:
+  beryl:
+    main: src/beryl.cr
+
+crystal: '>= 1.17.1'
+
+license: MIT
